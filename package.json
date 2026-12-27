@@ -1,0 +1,8 @@
+{
+  "name": "jansathi-ai-2",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Jansathi AI real-model starter prototype",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
